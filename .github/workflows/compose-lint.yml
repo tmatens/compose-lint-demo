@@ -21,7 +21,7 @@ jobs:
       # reports findings and exits non-zero. The findings are the point of
       # this repository, so the job is allowed to pass. A real project would
       # not set continue-on-error.
-      - uses: tmatens/compose-lint@ad1d18f46b594e89658acc08fbc73e04011829d9 # v1.6.0
+      - uses: tmatens/compose-lint@2266533f4a24f57a16fd9f2187f447c082b4827c # v1.12.2
         continue-on-error: true
         with:
           files: docker-compose.yml
